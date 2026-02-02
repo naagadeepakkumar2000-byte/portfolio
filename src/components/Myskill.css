@@ -1,0 +1,63 @@
+body {
+  background-color: lightblue;
+}
+
+.skills-title {
+  text-align: center;
+  font-size: 36px;
+  margin-top: 30px;
+  color: #333;
+}
+
+.inner {
+  width: 80%;
+  margin: 40px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  color: white;
+}
+
+.outer {
+  width: 40%;
+}
+
+.skill-name {
+  font-size: 20px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progressbar {
+  flex: 1;
+  height: 10px;
+  background-color: red;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progessfilling {
+  height: 100%;
+  background-color: orange;
+  border-radius: 5px;
+  transition: width 1s ease-in;
+}
+
+.percent {
+  font-size: 16px;
+  min-width: 40px;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .outer {
+    width: 100%;
+  }
+}
